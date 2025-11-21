@@ -1,4 +1,4 @@
-# calculadora_interes_compuesto
+# My first Flutter app
 
 A new Flutter project.
 
